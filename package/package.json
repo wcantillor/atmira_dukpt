@@ -1,0 +1,115 @@
+{
+  "_args": [
+    [
+      {
+        "raw": "@atmira/dukpt3des@0.2.0",
+        "scope": "@atmira",
+        "escapedName": "@atmira%2fdukpt3des",
+        "name": "@atmira/dukpt3des",
+        "rawSpec": "0.2.0",
+        "spec": "0.2.0",
+        "type": "version"
+      },
+      "/Users/angelgonzalez/Documents/Proyectos/corresponsales-app"
+    ]
+  ],
+  "_from": "@atmira/dukpt3des@^0.2.0",
+  "_id": "@atmira/dukpt3des@0.2.0",
+  "_inBundle": false,
+  "_inCache": true,
+  "_integrity": "sha1-DkokzhEFZXlb/pyPpAq2kNeyK3g=",
+  "_location": "/@atmira/dukpt3des",
+  "_nodeVersion": "6.9.4",
+  "_npmUser": {
+    "name": "xe63679",
+    "email": "angel.gonzalez@atmira.com"
+  },
+  "_npmVersion": "3.10.10",
+  "_phantomChildren": {},
+  "_requested": {
+    "type": "range",
+    "registry": true,
+    "raw": "@atmira/dukpt3des@^0.2.0",
+    "name": "@atmira/dukpt3des",
+    "escapedName": "@atmira%2fdukpt3des",
+    "scope": "@atmira",
+    "rawSpec": "^0.2.0",
+    "saveSpec": null,
+    "fetchSpec": "^0.2.0"
+  },
+  "_requiredBy": [
+    "#USER",
+    "/"
+  ],
+  "_resolved": "https://desarrollo.tecnologiafm.org:8081/nexus/repository/npm-all/@atmira/dukpt3des/-/dukpt3des-0.2.0.tgz",
+  "_shasum": "0e4a24ce110565795bfe9c8fa40ab690d7b22b78",
+  "_shrinkwrap": null,
+  "_spec": "@atmira/dukpt3des@^0.2.0",
+  "_where": "C:\\Users\\eanmendez\\Downloads\\dukpt-test",
+  "author": {
+    "name": "Ángel González",
+    "email": "angel.gonzalez@atmira.com"
+  },
+  "bugs": {
+    "url": "https://54.76.148.112:7443/gitlab/angel.gonzalez/dukpt-3des/issues"
+  },
+  "dependencies": {
+    "aes-js": "2.1.0"
+  },
+  "bundledDependencies": [
+    "aes-js"
+  ],
+  "deprecated": false,
+  "description": "Modificación sobre librería dukpt para encriptado/desencriptado sencillo de 3DES",
+  "devDependencies": {
+    "babel-cli": "6.18.0",
+    "babel-preset-es2015": "6.18.0",
+    "eslint": "3.13.0",
+    "eslint-config-airbnb": "13.0.0",
+    "eslint-plugin-import": "2.2.0",
+    "eslint-plugin-jsx-a11y": "2.2.3",
+    "eslint-plugin-react": "6.8.0",
+    "gulp": "3.9.1",
+    "gulp-coveralls": "0.1.4",
+    "gulp-eslint": "3.0.1",
+    "gulp-istanbul": "1.1.1",
+    "gulp-mocha": "3.0.1",
+    "randexp": "0.4.4",
+    "should": "11.1.2",
+    "sinon": "1.17.7"
+  },
+  "directories": {},
+  "dist": {
+    "shasum": "66337e7576997baaccab743c638aaff369aab1d7",
+    "tarball": "http://54.76.148.112:8081/nexus/repository/npm-all/dukpt3des/-/dukpt3des-0.2.0.tgz"
+  },
+  "gitHead": "7a0a80ad253c547b8afaf6bbc5cfac2004f89d37",
+  "homepage": "https://54.76.148.112:7443/gitlab/angel.gonzalez/dukpt-3des",
+  "keywords": [
+    "dukpt",
+    "encryption",
+    "security",
+    "payments"
+  ],
+  "license": "MIT",
+  "main": "dist/index.js",
+  "maintainers": [
+    {
+      "name": "xe63679",
+      "email": "angel.gonzalez@atmira.com"
+    }
+  ],
+  "name": "@atmira/dukpt3des",
+  "optionalDependencies": {},
+  "publishConfig": {
+    "registry": "http://54.76.148.112:8081/nexus/repository/npm-fmbbva/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://54.76.148.112:7443/gitlab/angel.gonzalez/dukpt-3des"
+  },
+  "scripts": {
+    "test": "gulp test"
+  },
+  "version": "0.2.0"
+}
